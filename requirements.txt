@@ -1,0 +1,14 @@
+# Основные библиотеки проекта Турагент
+streamlit
+pandas
+numpy
+networkx
+matplotlib
+scikit-learn
+textblob
+pillow
+
+# PyTorch CPU-only (устанавливаем отдельно, потому что нужен специальный индекс)
+torch
+torchvision
+torchaudio
